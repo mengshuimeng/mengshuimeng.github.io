@@ -1674,6 +1674,85 @@
           "title": "YOLO Local Testing and Server Training"
         }
       ]
+    },
+    {
+      "source": "第5章 复习思考题参考答案.md",
+      "destination": "content/docs/fundamentals/search-strategies-review",
+      "title": "搜索求解策略：第 5 章复习问答",
+      "date": "2026-11-29",
+      "authors": [
+        "萌睡梦"
+      ],
+      "tags": [
+        "人工智能",
+        "搜索算法"
+      ],
+      "enabled": false,
+      "delete": false
+    },
+    {
+      "source": "5090-share-workspace-fast-copy.md",
+      "destination": "content/docs/environment/wsl-guide/parallel-rsync-from-nfs",
+      "title": "用 rsync 并行复制 NFS 共享目录到本地工作区",
+      "date": "2026-11-30",
+      "authors": [
+        "萌睡梦"
+      ],
+      "tags": [
+        "Linux",
+        "NFS",
+        "rsync"
+      ],
+      "enabled": false,
+      "delete": false
+    },
+    {
+      "source": "一、打开实验 Codex（推荐使用之前确定的方式）.md",
+      "destination": "content/docs/ai/codex-experiment-writing-workspaces",
+      "title": "在 WSL 中分开使用 Codex 实验与写作工作区",
+      "date": "2026-11-29",
+      "authors": [
+        "萌睡梦"
+      ],
+      "tags": [
+        "Codex",
+        "WSL",
+        "实验管理"
+      ],
+      "enabled": false,
+      "delete": false
+    },
+    {
+      "source": "未命名.md",
+      "destination": "content/docs/environment/venv-tools/latex-submission-build-check",
+      "title": "用 LaTeXmk 重新编译论文并核对投稿源码包",
+      "date": "2026-12-01",
+      "authors": [
+        "萌睡梦"
+      ],
+      "tags": [
+        "LaTeX",
+        "论文排版",
+        "WSL"
+      ],
+      "enabled": false,
+      "delete": false
+    },
+    {
+      "source": "切换账号.md",
+      "destination": "content/docs/ai/codex-account-switch-checklist",
+      "title": "在 WSL 中切换 Codex 账号并恢复工作会话",
+      "date": "2026-12-02",
+      "authors": [
+        "萌睡梦"
+      ],
+      "tags": [
+        "Codex",
+        "WSL",
+        "账号管理"
+      ],
+      "enabled": false,
+      "delete": false
     }
   ]
 }

@@ -78,6 +78,11 @@ Translations and their local media are rendered into the same page bundle;
 missing media, duplicate languages, and source paths outside the configured root
 fail before replacement. The default Chinese page uses `index.md`.
 
+Notes edited for publication can keep a source-to-page mapping with
+`enabled: false`. Edit those website copies under `content/` when the original
+changes. The weekly task skips them so private details and raw formatting do
+not overwrite the edited pages.
+
 Install or update the current-user scheduled task:
 
 ```powershell

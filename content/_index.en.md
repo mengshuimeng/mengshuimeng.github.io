@@ -3,54 +3,18 @@ title:
 toc: false
 ---
 
-<div
-  style="
-    min-height: 70dvh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 0.9rem;
-    padding: 3rem 1rem 2rem 1rem;
-  "
->
-  <img
-    src="/avatar.webp"
-    alt="Mengshuimeng's avatar"
-    style="
-      width: 8rem;
-      height: 8rem;
-      display: block;
-      border-radius: 9999px;
-      object-fit: cover;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-    "
-  />
-
-  <h1 class="home-title-with-breathing" style="margin: 0; line-height: 1.15;"><span class="home-breathing-dot" aria-hidden="true"></span>Mengshuimeng</h1>
-
-  <p style="margin: 0; font-size: 1.05rem; opacity: 0.85;">
-    Undergraduate Student in Computer Science and Technology, Xinjiang University
-  </p>
-
-  <p style="margin: 0; max-width: 46rem; opacity: 0.75; line-height: 1.8;">
-    Interested in robotics vision, reinforcement learning, and embodied intelligence.<br>
-    Sharing project notes on person re-identification, robot perception, and system deployment.
-  </p>
-
-
-  <div
-    style="
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 1rem;
-      margin-top: 0.9rem;
-    "
-  >
+<div class="home-hero not-prose">
+  <div class="home-hero__portrait">
+    <img src="/avatar.webp" width="128" height="128" alt="Mengshuimeng's avatar" />
+  </div>
+  <h1 class="home-title-with-breathing"><span class="home-breathing-dot" aria-hidden="true"></span>Mengshuimeng</h1>
+  <p class="home-hero__byline">Computer Science and Technology undergraduate at Xinjiang University</p>
+  <p class="home-hero__intro">I study robot vision, reinforcement learning, and embodied intelligence.<br>Here I share notes on person re-identification, robot perception, and deployment.</p>
+  <div class="home-hero__actions">
+    <a class="home-hero__button home-hero__button--primary" href="/en/projects/">Explore projects <span aria-hidden="true">→</span></a>
+    <a class="home-hero__button" href="#reading-guide">Reading guide <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="home-hero__social">
     <a
       href="https://github.com/mengshuimeng"
       aria-label="GitHub"
@@ -79,6 +43,8 @@ toc: false
     </a>
   </div>
 </div>
+
+{{< home-reading >}}
 
 ## Quick Links
 

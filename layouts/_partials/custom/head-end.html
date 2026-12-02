@@ -1,0 +1,4 @@
+{{- if .IsHome }}
+  {{- $styles := slice (resources.Get "css/home-hero.css") (resources.Get "css/home-reading.css") | resources.Concat "css/home.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
+{{- end }}

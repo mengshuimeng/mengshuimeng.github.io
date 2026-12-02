@@ -1,0 +1,39 @@
+{{- $zh := eq .Page.Language.Lang "zh-cn" -}}
+{{- $topics := slice
+  (dict "icon" "camera" "title" (cond $zh "视觉采集与训练" "Camera setup and model training")
+    "notes" (slice
+      (dict "page" "/docs/robotics/realsense/mount-d435i/mount-d435i" "blurb" (cond $zh "沿着 USB、WSL 和 ROS 2 逐层检查相机连接。" "Trace a camera connection through USB, WSL and ROS 2."))
+      (dict "page" "/docs/cv/yolo-training/yolo-local-testing-and-server-training" "blurb" (cond $zh "用小样本在本地试跑，再到服务器跟踪训练曲线。" "Check a small run locally, then track training on the server."))))
+  (dict "icon" "cube" "title" (cond $zh "机器人仿真入门" "Getting started with simulation")
+    "notes" (slice
+      (dict "page" "/docs/fundamentals/dof/what-is-dof" "blurb" (cond $zh "从一个关节出发，读懂代码里的位置和速度变量。" "Connect a single joint to the position and velocity variables in code."))
+      (dict "page" "/docs/rl-sim/isaac-lab/isaac-lab-overview" "blurb" (cond $zh "找到 robot_lab 开源项目，它基于 Isaac Lab 扩展机器人强化学习环境。" "See where Isaac Lab fits into a robot policy training workflow."))))
+  (dict "icon" "terminal" "title" (cond $zh "开发环境与版本管理" "Development tools")
+    "notes" (slice
+      (dict "page" "/docs/environment/conda-guide/conda-guide" "blurb" (cond $zh "为项目创建独立的 Python 环境，安装并验证依赖。" "Create a Python environment for one project and verify its dependencies."))
+      (dict "page" "/docs/environment/git-guide/git-usage-guide" "blurb" (cond $zh "从拉取更新到检查改动、提交和推送，走一遍日常工作流。" "Follow a change from pulling updates to reviewing, committing and pushing."))))
+-}}
+<section id="reading-guide" class="home-reading" aria-labelledby="home-reading-title">
+  <h2 id="home-reading-title">{{ cond $zh "按主题读笔记" "Explore the notes" }}</h2>
+  <div class="home-reading__topics">
+    {{ range $index, $topic := $topics }}
+      <details class="home-reading__topic" name="reading-topic"{{ if eq $index 0 }} open{{ end }}>
+        <summary class="home-reading__summary">
+          <span class="home-reading__icon" aria-hidden="true">{{ partial "utils/icon.html" (dict "name" $topic.icon) }}</span>
+          <span>{{ $topic.title }}</span>
+          <span class="home-reading__chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="home-reading__notes">
+          {{ range $note := $topic.notes }}
+            {{ with $.Page.Site.GetPage $note.page }}
+              <a class="home-reading__link" href="{{ .RelPermalink }}">
+                <span class="home-reading__name">{{ .LinkTitle }} <span class="home-reading__arrow" aria-hidden="true">→</span></span>
+                <span class="home-reading__blurb">{{ $note.blurb }}</span>
+              </a>
+            {{ end }}
+          {{ end }}
+        </div>
+      </details>
+    {{ end }}
+  </div>
+</section>

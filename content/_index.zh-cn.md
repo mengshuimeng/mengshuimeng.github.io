@@ -3,74 +3,18 @@ title:
 toc: false
 ---
 
-<div
-  style="
-    min-height: 70dvh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 0.9rem;
-    padding: 3rem 1rem 2rem 1rem;
-  "
->
-  <img
-    src="/avatar.webp"
-    alt="萌睡梦的头像"
-    style="
-      width: 8rem;
-      height: 8rem;
-      display: block;
-      border-radius: 9999px;
-      object-fit: cover;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-    "
-  />
-  <h1 class="home-title-with-breathing" style="margin: 0; line-height: 1.15;"><span class="home-breathing-dot" aria-hidden="true"></span>萌睡梦</h1>
-  <p style="margin: 0; font-size: 1.05rem; opacity: 0.85;">
-    新疆大学 · 计算机科学与技术本科生
-  </p>
-
-  <p style="margin: 0; max-width: 46rem; opacity: 0.75; line-height: 1.8;">
-    关注机器人视觉、强化学习与具身智能。<br>
-    记录行人重识别、机器人感知与系统部署的项目实践。
-  </p>
-
-  <div
-    style="
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.8rem;
-      margin-top: 0.9rem;
-    "
-  >
-    <a
-      href="/projects"
-      style="
-        display: inline-block;
-        padding: 0.7rem 1.1rem;
-        border-radius: 0.9rem;
-        text-decoration: none;
-        font-weight: 600;
-        background: #2563eb;
-        color: white;
-      "
-    >查看项目</a>
+<div class="home-hero not-prose">
+  <div class="home-hero__portrait">
+    <img src="/avatar.webp" width="128" height="128" alt="萌睡梦的头像" />
   </div>
-
-  <div
-    style="
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 1rem;
-      margin-top: 0.9rem;
-    "
-  >
+  <h1 class="home-title-with-breathing"><span class="home-breathing-dot" aria-hidden="true"></span>萌睡梦</h1>
+  <p class="home-hero__byline">新疆大学 · 计算机科学与技术本科生</p>
+  <p class="home-hero__intro">关注机器人视觉、强化学习与具身智能。<br>记录行人重识别、机器人感知与系统部署的项目实践。</p>
+  <div class="home-hero__actions">
+    <a class="home-hero__button home-hero__button--primary" href="/projects/">查看项目 <span aria-hidden="true">→</span></a>
+    <a class="home-hero__button" href="#reading-guide">阅读导览 <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="home-hero__social">
     <a
       href="https://github.com/mengshuimeng"
       aria-label="GitHub"
@@ -99,6 +43,8 @@ toc: false
     </a>
   </div>
 </div>
+
+{{< home-reading >}}
 
 ## 快速入口
 

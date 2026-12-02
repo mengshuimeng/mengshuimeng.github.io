@@ -1,0 +1,147 @@
+.home-reading {
+  --reading-line: #dce3ed;
+  --reading-accent: #2457be;
+  --reading-tint: #f2f6ff;
+  --reading-muted: #526278;
+  scroll-margin-top: 5rem;
+}
+
+.dark .home-reading {
+  --reading-line: #354050;
+  --reading-accent: #9cbdff;
+  --reading-tint: #1c2739;
+  --reading-muted: #afbdd0;
+}
+
+.home-reading__topics {
+  display: grid;
+  gap: .65rem;
+  margin-top: 1rem;
+}
+
+.home-reading__topic {
+  border: 1px solid var(--reading-line);
+  border-radius: .95rem;
+}
+
+.home-reading__topic[open] {
+  border-color: color-mix(in srgb, var(--reading-accent) 36%, var(--reading-line));
+}
+
+.home-reading__summary {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .82rem 1rem;
+  border-radius: inherit;
+  font-weight: 650;
+  line-height: 1.5;
+  list-style: none;
+  cursor: pointer;
+}
+
+.home-reading__summary::before,
+.home-reading__summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-reading__icon {
+  display: grid;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: .6rem;
+  background: var(--reading-tint);
+  color: var(--reading-accent);
+}
+
+.home-reading__icon svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.home-reading__chevron {
+  flex: none;
+  width: .55rem;
+  height: .55rem;
+  margin: 0 .35rem 0 auto;
+  border: solid var(--reading-accent);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(-45deg);
+}
+
+.home-reading__topic[open] .home-reading__chevron {
+  transform: rotate(45deg);
+}
+
+.home-reading__notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: .2rem 1rem 1rem;
+}
+
+.home-reading a.home-reading__link {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  padding: .75rem .85rem;
+  border-inline-start: 2px solid var(--reading-line);
+  color: var(--reading-accent);
+  text-decoration: none;
+}
+
+.home-reading__name {
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.home-reading__arrow {
+  display: inline-block;
+}
+
+.home-reading__blurb {
+  color: var(--reading-muted);
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.home-reading :is(summary, a):focus-visible {
+  outline: 2px solid var(--reading-accent);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .home-reading__summary:hover,
+  .home-reading__link:hover {
+    background-color: var(--reading-tint);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-reading__chevron,
+  .home-reading__arrow {
+    transition: transform .2s ease;
+  }
+
+  .home-reading__link:is(:hover, :focus-visible) .home-reading__arrow {
+    transform: translateX(.25rem);
+  }
+
+  .home-reading__topic[open] .home-reading__notes {
+    animation: home-reading-open .22s ease-out;
+  }
+
+  @keyframes home-reading-open {
+    from { opacity: .65; transform: translateY(-.25rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (max-width: 38rem) {
+  .home-reading__notes {
+    grid-template-columns: 1fr;
+    gap: .5rem;
+  }
+}
